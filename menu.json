@@ -155,6 +155,18 @@
       "image": "images/menu/1000083790-1795179044340.jpg",
       "active": true,
       "featured": false
+    },
+    {
+      "id": "noodles-1796131060816",
+      "category": "Food",
+      "name_en": "Noodles",
+      "name_si": "නූඩ්ල්ස්",
+      "name_ta": "நூடுல்ஸ்",
+      "description_en": "",
+      "price": "220",
+      "image": "images/menu/1000086217-1796131056892.jpg",
+      "active": true,
+      "featured": false
     }
   ]
 }
